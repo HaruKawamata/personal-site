@@ -4,7 +4,7 @@ title: "So Fry'd - Nashville Hot"
 pubDate: 2026-12-01
 description: "The archetypical Nashville Hot"
 image:
-    url: "/images/posts/so-fryd/nashville.jpeg"
+    url: "/images/posts/so-fryd/nashville-hot.jpeg"
     alt: "A nashville chicken burger wrapped in paper."
 tags: ["rosasafi", "burger", "chicken burger", "so fry'd"]
 mapsLink: "https://maps.app.goo.gl/98ie1oAq8eNLFcYp7"

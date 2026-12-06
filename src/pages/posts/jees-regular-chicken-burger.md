@@ -17,4 +17,4 @@ The texture was really good. The chicken and cabbage both have a nice satisfying
 
 Speaking of cost, I don’t usually think price worth remarking upon since most burger places have a similar pricing scheme, but the Jee’s regular chicken burger is only $15! An absolute steal.
 
-3/4
+2/4
